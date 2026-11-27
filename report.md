@@ -5,3 +5,4 @@
 3. Создал файл отчёта report.md и поместил его в репозиторий.
 4. Зафиксировал изменения и создал перввую версию отчёта в Git с помощью git commit.
 5. Созадл новую ветку report-branch и переключился на неё.
+Published static site on GitHub Pages: https://max-vvit.github.io/
